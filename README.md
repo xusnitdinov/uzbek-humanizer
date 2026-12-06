@@ -22,6 +22,10 @@ qiling.
 
 Honest bar: **calque-safe, more natural drafts**. Product quiz / marketing still need synonym taste + often a native pass. Heavy slang / legal / medical = draft.
 
+## Built with Grok
+
+This project was built with Grok models in Grok Build (formerly Cursor).
+
 ---
 
 ## Install
