@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 1.6.1 - 2026-12-06
+
+- README: short note that the project was built with Grok models in Grok Build (formerly Cursor)
+- CLI: `--ai grok` and `--ai grok-build` alias `cursor` (same `.cursor/skills` paths). Docs label that target Grok Build (Cursor).
+
 ## 1.6.0 - 2026-10-06
 
 - Orthography: inbound ö/õ/ó/ò/ō, ğ, ş, ç and acute ´ normalize to the current alphabet. Brand and ALL-CAPS suffixes (`Goʼda`, `PUBGʼga`) stay tutuq. Output does not switch to ö/ğ unless the user asks, and that line stays draft.

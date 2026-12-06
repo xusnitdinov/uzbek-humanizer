@@ -9,7 +9,7 @@
 
 > AI is fluent. Latin Uzbek from models is still weirdly stiff - wrong apostrophes, English word order, broken suffixes, `Siz` mixed with `-san`, and calques nobody in Toshkent says.
 
-**uzbek-humanizer** is a real [Agent Skills](https://agentskills.io) skill (not a README cosplay). Install once. Cursor, Claude, Codex, Windsurf, Copilot and friends load it when you ask for Uzbek copy - then rewrite like a human.
+**uzbek-humanizer** is a real [Agent Skills](https://agentskills.io) skill (not a README cosplay). Install once. Grok Build (Cursor), Claude, Codex, Windsurf, Copilot and friends load it when you ask for Uzbek copy - then rewrite like a human.
 
 ```text
 Before                         After
@@ -21,6 +21,10 @@ qiling.
 ```
 
 Honest bar: **calque-safe, more natural drafts**. Product quiz / marketing still need synonym taste + often a native pass. Heavy slang / legal / medical = draft.
+
+## Built with Grok
+
+This project was built with Grok models in Grok Build (formerly Cursor).
 
 ---
 
@@ -45,7 +49,7 @@ cd /path/to/your/project
 
 # Install for your AI assistant
 uzhumanizer init --ai claude        # Claude Code
-uzhumanizer init --ai cursor        # Cursor
+uzhumanizer init --ai cursor        # Grok Build (Cursor) (alias: grok, grok-build)
 uzhumanizer init --ai windsurf      # Windsurf
 uzhumanizer init --ai antigravity   # Antigravity
 uzhumanizer init --ai copilot       # GitHub Copilot
@@ -66,7 +70,7 @@ uzhumanizer init --ai all           # every supported target
 #### Global install (available for all projects)
 
 ```bash
-uzhumanizer init --ai cursor --global     # ~/.cursor/skills/ (all Cursor projects)
+uzhumanizer init --ai cursor --global     # ~/.cursor/skills/ (Grok Build (Cursor), all projects)
 uzhumanizer init --ai claude --global     # ~/.claude/skills/
 uzhumanizer init --ai agents --global     # XDG agents/skills (universal)
 uzhumanizer init --ai all --global        # all supported agents

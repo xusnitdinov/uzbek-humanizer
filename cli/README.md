@@ -9,6 +9,8 @@ uzhumanizer init --ai all --global
 uzhumanizer uninstall --ai cursor
 ```
 
+`cursor` is Grok Build (Cursor). `--ai grok` and `--ai grok-build` install to the same paths.
+
 Bundles the full skill payload. Prefer this registry (npmjs) for normal installs.
 
 GitHub Packages mirror (optional, needs `read:packages` token):

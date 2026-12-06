@@ -1,7 +1,7 @@
 {
   "name": "uzbek-humanizer-cli",
-  "version": "1.6.0",
-  "description": "Install uzbek-humanizer (+ /uzbek-humanize slash) Agent Skills into Cursor, Claude, Codex, and more",
+  "version": "1.6.1",
+  "description": "Install uzbek-humanizer (+ /uzbek-humanize slash) Agent Skills into Grok Build (Cursor), Claude, Codex, and more",
   "bin": {
     "uzhumanizer": "bin/uzhumanizer.js"
   },

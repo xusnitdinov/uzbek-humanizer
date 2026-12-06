@@ -11,7 +11,7 @@ description: >-
 license: MIT
 metadata:
   author: xusnitdinov
-  version: "1.6.0"
+  version: "1.6.1"
 ---
 
 # uzbek-humanizer
@@ -176,7 +176,7 @@ Good: `Bu ilova menga juda yoqadi. Toʻgʻri javobni belgilang. Guruh ishi oʻxs
 
 ## Install note (agents)
 
-- Project: `uzhumanizer init --ai cursor` → `.cursor/skills/`
+- Project (Grok Build (Cursor)): `uzhumanizer init --ai cursor` → `.cursor/skills/` (`--ai grok` and `--ai grok-build` use the same paths)
 - Global (all repos): `uzhumanizer init --ai cursor --global` → `~/.cursor/skills/`
 - Source of truth: https://github.com/xusnitdinov/uzbek-humanizer - sync local patches back to the repo
 

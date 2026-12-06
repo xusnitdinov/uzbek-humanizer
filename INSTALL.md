@@ -17,7 +17,7 @@ npx skills add xusnitdinov/uzbek-humanizer --skill uzbek-humanizer --skill uzbek
 ## Option B - branded installer (npmjs) - preferred
 
 ```bash
-npm i -g uzbek-humanizer-cli@1.6.0
+npm i -g uzbek-humanizer-cli@1.6.1
 uzhumanizer init --ai cursor
 uzhumanizer init --ai all --global
 ```
@@ -43,7 +43,7 @@ npm uninstall -g uzbek-humanizer-cli
 Scoped package `@xusnitdinov/uzbek-humanizer-cli`. Needs a GitHub token with `read:packages`. CI publishes this too so the repo Packages sidebar stays filled.
 
 ```bash
-npm i -g @xusnitdinov/uzbek-humanizer-cli@1.6.0 --registry=https://npm.pkg.github.com
+npm i -g @xusnitdinov/uzbek-humanizer-cli@1.6.1 --registry=https://npm.pkg.github.com
 uzhumanizer init --ai all --global
 ```
 
@@ -68,6 +68,8 @@ node cli/bin/uzhumanizer.js init --ai cursor
 ### `--ai` values
 
 `cursor` | `claude` | `codex` | `copilot` | `windsurf` | `cline` | `roo` | `amp` | `goose` | `trae` | `kilo` | `opencode` | `continue` | `gemini-cli` | `antigravity` | `agents` | `all`
+
+`cursor` is Grok Build (Cursor). `--ai grok` and `--ai grok-build` are aliases for `cursor` and install to the same paths (project `.cursor/skills`, global `~/.cursor/skills`). `--ai cursor` stays the canonical name.
 
 Unknown agents: use `agents` (project `.agents/skills`, global XDG `agents/skills`) or copy manually.
 
