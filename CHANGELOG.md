@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.6.1 - 2026-12-06
+
 - README: short note that the project was built with Grok models in Grok Build (formerly Cursor)
 - CLI: `--ai grok` and `--ai grok-build` alias `cursor` (same `.cursor/skills` paths). Docs label that target Grok Build (Cursor).
 
