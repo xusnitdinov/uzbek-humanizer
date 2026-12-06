@@ -29,6 +29,7 @@ npm run test:normalize
 # try installer against a project cwd
 node cli/bin/uzhumanizer.js init --ai cursor
 node cli/bin/uzhumanizer.js uninstall --ai cursor
+# cursor is Grok Build (Cursor). grok and grok-build are aliases (same paths).
 node cli/bin/uzhumanizer.js versions
 
 # draft helpers

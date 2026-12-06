@@ -97,6 +97,7 @@ Buckets exist so coverage is visible (`lexicon`, `web-i18n`, `calque`, …). New
 ### CLI / install
 
 - Agent targets live in `cli/lib/init.js` (`TARGETS` + `ALIASES`)
+- `cursor` is Grok Build (Cursor). Aliases `grok` and `grok-build` install to the same paths as `cursor`
 - Install must keep shipping **both** packs
 - After CLI behavior changes, exercise:
 

@@ -15,11 +15,14 @@ Usage:
   uzhumanizer --help
 
 --ai: cursor | claude | windsurf | agents | all | …
+      cursor is Grok Build (Cursor). Aliases grok and grok-build
+      install to the same paths. --ai cursor is unchanged.
       (also: codex, copilot, cline, roo, amp, goose, trae, kilo,
        opencode, continue, gemini-cli, antigravity + aliases)
 
 Examples:
   uzhumanizer init --ai cursor
+  uzhumanizer init --ai grok
   uzhumanizer init --ai claude --global
   uzhumanizer init --ai all --global
   uzhumanizer update --ai cursor

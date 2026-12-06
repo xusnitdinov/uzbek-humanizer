@@ -69,6 +69,8 @@ node cli/bin/uzhumanizer.js init --ai cursor
 
 `cursor` | `claude` | `codex` | `copilot` | `windsurf` | `cline` | `roo` | `amp` | `goose` | `trae` | `kilo` | `opencode` | `continue` | `gemini-cli` | `antigravity` | `agents` | `all`
 
+`cursor` is Grok Build (Cursor). `--ai grok` and `--ai grok-build` are aliases for `cursor` and install to the same paths (project `.cursor/skills`, global `~/.cursor/skills`). `--ai cursor` stays the canonical name.
+
 Unknown agents: use `agents` (project `.agents/skills`, global XDG `agents/skills`) or copy manually.
 
 ### Project vs global

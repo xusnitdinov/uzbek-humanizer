@@ -171,6 +171,9 @@ const ALIASES = {
   universal: "agents",
   "github-copilot": "copilot",
   "claude-code": "claude",
+  // Grok Build is the renamed Cursor app and scans .cursor/skills.
+  grok: "cursor",
+  "grok-build": "cursor",
 };
 
 function isSymlink(p) {
@@ -358,6 +361,7 @@ export {
   TARGETS,
   ALIASES,
   REQUIRED_PACKS,
+  resolveTargets,
   resolveSkillRoot,
   resolveSkillPacks,
 };
